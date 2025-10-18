@@ -1,0 +1,71 @@
+body{
+    padding:0px;
+    margin:0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     font-family: 'Poppins', sans-serif;
+}
+.outercontainer{
+    border:7px solid black;
+    height:600px;
+    width:300px;
+    border-radius: 50px;
+    background-color: lavender;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.answer{
+    height: 30%;
+    width: 90%;
+    display:flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    font-size: 100px;
+    font-weight: 400;
+}
+.key{
+    height: 70%;
+    width: 90%;
+}
+
+.keygrid{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    height:20%;
+
+}
+.calculator-btn{
+    border: 1px solid black;
+    border-radius:50px;
+    cursor: pointer;
+}
+.key-btn{
+    width: 60px;
+    height:60px;
+}
+.zerokey{
+    width: 135px;
+    height:60px;
+    text-align: left;
+    padding-left: 40px;
+}
+.greystyle{
+    background-color: grey;
+    font-size:40px;
+}
+.greenstyle{
+    background-color: green;
+    font-size:40px;
+}
+.whitestyle{
+    background-color:white;
+    font-size:40px;
+}
+.transstyle{
+    background-color: rgb(120, 157, 169);
+    font-size:35px;
+}
